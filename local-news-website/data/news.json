@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": { "en": "Baramati Breaking News", "mr": "बारामती ब्रेकिंग बातमी" },
+    "date": "25 April 2024",
+    "image": "news1.jpg",
+    "content": {
+      "en": "A major incident occurred in Baramati today.",
+      "mr": "आज बारामतीमध्ये एक मोठी घटना घडली."
+    }
+  },
+  {
+    "id": 2,
+    "title": { "en": "Local Job Update", "mr": "स्थानिक नोकरी अपडेट" },
+    "date": "25 April 2024",
+    "image": "news2.jpg",
+    "content": {
+      "en": "New job opportunities announced.",
+      "mr": "नवीन नोकरीच्या संधी जाहीर करण्यात आल्या."
+    }
+  },
+  {
+    "id": 3,
+    "title": { "en": "Road Development Work", "mr": "रस्ते विकास काम" },
+    "date": "24 April 2024",
+    "image": "news3.jpg",
+    "content": {
+      "en": "Road development work has started.",
+      "mr": "रस्ते विकासाचे काम सुरू झाले आहे."
+    }
+  }
+]
